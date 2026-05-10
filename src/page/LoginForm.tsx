@@ -38,7 +38,7 @@ export default function LoginForm() {
     const cleanPassword = data.password.trim();
 
     // Logika pengecekan kredensial
-    if (cleanEmail === "hpycitra@gmail.com" && cleanPassword === "apaajadeh") {
+    if (cleanEmail === "vebyambiya@gmail.com" && cleanPassword === "infogacor") {
       localStorage.setItem("token", "dummy_token");
       login(cleanEmail); 
       alert("Login berhasil!");
